@@ -88,7 +88,6 @@ fun GameResultOverlay(
                     rotationSpeed = (random.nextFloat() - 0.5f) * 10f
                 )
             }
-            while (true) {
                     }
                 }
             }
