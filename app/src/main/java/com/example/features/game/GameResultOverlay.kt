@@ -95,6 +95,7 @@ fun GameResultOverlay(
             // letting withFrameNanos propagate CancellationException.
             coroutineScope {
                 while (isActive) {
+                    withFrameNanos { }
                     }
                 }
             }
