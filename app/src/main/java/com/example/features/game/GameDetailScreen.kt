@@ -306,7 +306,6 @@ fun GameDetailScreen(
                                     // Credit only the net profit to winnings (the stake was
                                     // already deducted from the deposit balance on entry).
                                     viewModel.awardWinnings(profit) { /* fire-and-forget for demo */ }
-                                    viewModel.recordGamePlayed("Rocket Multiplier X", true, profit)
                                 }
                             )
                         }
