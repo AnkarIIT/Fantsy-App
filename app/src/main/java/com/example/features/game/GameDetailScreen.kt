@@ -309,6 +309,7 @@ fun GameDetailScreen(
                                     // which awardWinnings would reject.
                                     if (profit > 0) {
                                         viewModel.awardWinnings(profit) { /* fire-and-forget for demo */ }
+                                    }
                                 }
                             )
                         }
