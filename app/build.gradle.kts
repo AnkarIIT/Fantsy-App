@@ -7,6 +7,7 @@ plugins {
 
 android {
   namespace = "com.example"
+  compileSdk = 37
 
   defaultConfig {
     applicationId = "com.royalegaming.app"
