@@ -308,6 +308,7 @@ fun GameDetailScreen(
                                     // Guard against 0.0 profit (cash-out at exactly 1.0×)
                                     // which awardWinnings would reject.
                                     if (profit > 0) {
+                                        viewModel.awardWinnings(profit) { /* fire-and-forget for demo */ }
                                 }
                             )
                         }
