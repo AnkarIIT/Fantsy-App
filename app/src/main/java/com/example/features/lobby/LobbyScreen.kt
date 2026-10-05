@@ -71,7 +71,6 @@ fun LobbyScreen(
 
     var showDepositDialog by remember { mutableStateOf(false) }
     var showJoinConfirmDialog by remember { mutableStateOf<TournamentMatch?>(null) }
-    var snackbarHostState = remember { SnackbarHostState() }
 
     fun triggerVibration() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
