@@ -96,7 +96,6 @@ fun GameResultOverlay(
                     val nextX = p.x + p.drift / 70f + sway
                     if (nextY > 1.15f) {
                         p.copy(x = random.nextFloat(), y = -0.1f, drift = (random.nextFloat() - 0.5f) * 0.5f)
-                    } else {
                     }
                 }
             }
