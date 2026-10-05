@@ -89,7 +89,6 @@ fun GameResultOverlay(
                 )
             }
             while (true) {
-                withFrameNanos { }
                     }
                 }
             }
