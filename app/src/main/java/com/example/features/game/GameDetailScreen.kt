@@ -348,6 +348,7 @@ fun GameDetailScreen(
                                     if (profit > 0) {
                                         viewModel.awardWinnings(profit) { }
                                     }
+                                    viewModel.recordGamePlayed("Rocket Multiplier X", profit > 0, profit)
                                 }
                         )
                         is MatchmakingState.Completed -> GameFinishedView(
