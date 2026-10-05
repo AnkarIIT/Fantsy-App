@@ -91,6 +91,7 @@ fun GameResultOverlay(
             // Animate confetti continuously while the overlay is mounted.
             // isActive is a CoroutineScope extension, so the loop runs inside
             // coroutineScope { } which gives us that receiver. The loop exits
+            // when LaunchedEffect is cancelled (composable leaves composition),
                     }
                 }
             }
