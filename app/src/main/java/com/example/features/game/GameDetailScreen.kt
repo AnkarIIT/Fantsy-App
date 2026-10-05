@@ -305,6 +305,7 @@ fun GameDetailScreen(
 
                                     // Credit only the net profit to winnings (the stake was
                                     // already deducted from the deposit balance on entry).
+                                    // Guard against 0.0 profit (cash-out at exactly 1.0×)
                                 }
                             )
                         }
