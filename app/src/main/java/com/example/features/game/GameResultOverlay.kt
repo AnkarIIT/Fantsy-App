@@ -103,6 +103,7 @@ fun GameResultOverlay(
                         if (nextY > 1.15f) {
                             p.copy(x = random.nextFloat(), y = -0.1f, drift = (random.nextFloat() - 0.5f) * 0.5f)
                         } else {
+                            p.copy(x = nextX, y = nextY, rotation = p.rotation + p.rotationSpeed / 70f)
                     }
                 }
             }
