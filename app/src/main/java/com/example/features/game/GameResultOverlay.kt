@@ -90,7 +90,6 @@ fun GameResultOverlay(
             }
             while (true) {
                 withFrameNanos { }
-                particles = particles.map { p ->
                     }
                 }
             }
