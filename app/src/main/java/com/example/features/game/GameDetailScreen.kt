@@ -346,7 +346,6 @@ fun GameDetailScreen(
                                     matchState = MatchmakingState.Completed(multiplier, profit, "SUCCESS")
                                     triggerVibration(longArrayOf(0, 100, 50, 100))
                                     viewModel.awardWinnings(profit) { }
-                                    viewModel.recordGamePlayed("Rocket Multiplier X", true, profit)
                                 }
                         )
                         is MatchmakingState.Completed -> GameFinishedView(
