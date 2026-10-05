@@ -97,6 +97,7 @@ fun GameResultOverlay(
                 while (isActive) {
                     withFrameNanos { }
                     particles = particles.map { p ->
+                        val sway = sin(p.y * 22f + p.swaySeed) * 0.012f
                     }
                 }
             }
