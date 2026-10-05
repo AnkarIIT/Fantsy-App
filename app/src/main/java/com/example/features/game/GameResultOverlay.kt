@@ -94,6 +94,7 @@ fun GameResultOverlay(
             // when LaunchedEffect is cancelled (composable leaves composition),
             // letting withFrameNanos propagate CancellationException.
             coroutineScope {
+                while (isActive) {
                     }
                 }
             }
