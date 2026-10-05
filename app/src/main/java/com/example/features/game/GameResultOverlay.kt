@@ -96,6 +96,7 @@ fun GameResultOverlay(
             coroutineScope {
                 while (isActive) {
                     withFrameNanos { }
+                    particles = particles.map { p ->
                     }
                 }
             }
