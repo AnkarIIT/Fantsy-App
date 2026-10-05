@@ -92,6 +92,7 @@ fun GameResultOverlay(
             // isActive is a CoroutineScope extension, so the loop runs inside
             // coroutineScope { } which gives us that receiver. The loop exits
             // when LaunchedEffect is cancelled (composable leaves composition),
+            // letting withFrameNanos propagate CancellationException.
                     }
                 }
             }
