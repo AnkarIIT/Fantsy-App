@@ -99,6 +99,7 @@ fun GameResultOverlay(
                     particles = particles.map { p ->
                         val sway = sin(p.y * 22f + p.swaySeed) * 0.012f
                         val nextY = p.y + p.speed / 70f
+                        val nextX = p.x + p.drift / 70f + sway
                     }
                 }
             }
