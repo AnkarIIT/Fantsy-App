@@ -345,6 +345,7 @@ fun GameDetailScreen(
                                     val profit = payoutWon - initialStakeFee
                                     matchState = MatchmakingState.Completed(multiplier, profit, "SUCCESS")
                                     triggerVibration(longArrayOf(0, 100, 50, 100))
+                                    if (profit > 0) {
                                 }
                         )
                         is MatchmakingState.Completed -> GameFinishedView(
