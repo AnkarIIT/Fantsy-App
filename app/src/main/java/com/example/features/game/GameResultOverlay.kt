@@ -32,6 +32,7 @@ import com.example.ui.theme.*
 import kotlin.math.sin
 import kotlin.random.Random
 import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.isActive
 
 private data class ConfettiParticle(
     val x: Float,
