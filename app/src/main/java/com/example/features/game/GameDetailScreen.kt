@@ -347,6 +347,7 @@ fun GameDetailScreen(
                                     triggerVibration(longArrayOf(0, 100, 50, 100))
                                     if (profit > 0) {
                                         viewModel.awardWinnings(profit) { }
+                                    }
                                 }
                         )
                         is MatchmakingState.Completed -> GameFinishedView(
