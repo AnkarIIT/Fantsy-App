@@ -100,6 +100,7 @@ fun GameResultOverlay(
                         val sway = sin(p.y * 22f + p.swaySeed) * 0.012f
                         val nextY = p.y + p.speed / 70f
                         val nextX = p.x + p.drift / 70f + sway
+                        if (nextY > 1.15f) {
                     }
                 }
             }
