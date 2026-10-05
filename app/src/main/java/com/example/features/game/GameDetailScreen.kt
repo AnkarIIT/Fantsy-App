@@ -310,6 +310,7 @@ fun GameDetailScreen(
                                     if (profit > 0) {
                                         viewModel.awardWinnings(profit) { /* fire-and-forget for demo */ }
                                     }
+                                    viewModel.recordGamePlayed("Rocket Multiplier X", profit > 0, profit)
                                 }
                             )
                         }
